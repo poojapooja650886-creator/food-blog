@@ -3,31 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Food Blog</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header img {
+            height: 60px;
+            width: auto;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .hero img {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            border-radius: 8px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+        .gallery-item {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .gallery-item h3 {
+            padding: 1rem;
+            margin: 0;
+        }
+        .gallery-item p {
+            padding: 0 1rem 1rem;
+            margin: 0;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
 </head>
 <body>
-    <header style="height:100px;background-color:yellowgreen;display:flex;">
-        <img src="./logo.jng"alt="logo"width="50px"height="50px"/>
-        <h2>Food blog</h2>
+    <header>
+        <img src="./logo.jpg" alt="Food Blog Logo">
+        <h1>Food Blog</h1>
         <nav>
-            <ul style="display:flex;list-style-type:none;">
-                <li>Home</li>
-                <li>About</li>
-                <li>Items</li>
-                <li>Bookings</li>
-                <li>Login</li>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Recipes</a></li>
+                <li><a href="#">Contact</a></li>
             </ul>
         </nav>
     </header>
-    <main style="height:1600px;background-color:antiquewhite;">
-        <div style="display:flex;">
-        <article style="height:200px;background-color:azure;width:1200px"></article>
-       <section style="height:200px;width:1200px;background-color:aqua;">
-       </div>
-       </section> 
+    <main>
+        <section class="hero">
+            <h2>Welcome to Our Food Blog</h2>
+            <p>Discover delicious recipes and culinary adventures!</p>
+            <img src="https://source.unsplash.com/random/800x400/?food" alt="Delicious food">
+        </section>
+        <section class="gallery">
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/random/400x300/?pizza" alt="Pizza">
+                <h3>Classic Margherita Pizza</h3>
+                <p>A simple yet delicious pizza with fresh tomatoes, mozzarella, and basil.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/random/400x300/?pasta" alt="Pasta">
+                <h3>Homemade Pasta</h3>
+                <p>Learn how to make fresh pasta from scratch with our easy recipe.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/random/400x300/?salad" alt="Salad">
+                <h3>Fresh Garden Salad</h3>
+                <p>A healthy and refreshing salad perfect for any meal.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/random/400x300/?burger" alt="Burger">
+                <h3>Gourmet Burger</h3>
+                <p>Indulge in this juicy burger with all the fixings.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/random/400x300/?cake" alt="Cake">
+                <h3>Chocolate Cake</h3>
+                <p>A decadent dessert that's sure to satisfy your sweet tooth.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/random/400x300/?sushi" alt="Sushi">
+                <h3>Fresh Sushi Rolls</h3>
+                <p>Experience the art of sushi with our authentic recipes.</p>
+            </div>
+        </section>
     </main>
-    <footer style="height:400px;background-color:red;">
-
+    <footer>
+        <p>&copy; 2023 Food Blog. All rights reserved.</p>
     </footer>
 </body>
 </html>
